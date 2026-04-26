@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/add_item"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdminAddItem">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+        <include android:id="@+id/header" layout="@layout/admin_screens_header_layout"/>
+
+        <EditText
+            android:id="@+id/item_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/MyEditTextStyle"
+            android:textColorHint="@color/black"
+            android:hint="Item Name"
+            android:padding="16dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="30dp"
+            />
+        <EditText
+            android:id="@+id/item_price"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/MyEditTextStyle"
+            android:textColorHint="@color/black"
+            android:hint="Item Price"
+            android:padding="16dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="16dp"
+            />
+        <TextView
+            android:id="@+id/item_image"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/MyEditTextStyle"
+            android:text="Item Image"
+            android:textColorHint="@color/black"
+            android:padding="16dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="16dp"
+            android:drawableEnd="@drawable/ic_plus_circle_black"
+            />
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_logo"
+            android:layout_marginTop="8dp"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/MyEditTextStyle"
+            android:textColorHint="@color/black"
+            android:text="Short Description"
+            android:padding="6dp"
+            android:textStyle="italic"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="16dp"
+            />
+        <EditText
+            android:id="@+id/item_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/MyEditTextStyle"
+            android:textColorHint="@color/black"
+            android:hint="Type Here your Item Description"
+            android:padding="8dp"
+            android:inputType="textMultiLine"
+            android:minLines="1"
+            android:maxLines="4"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="6dp"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/MyEditTextStyle"
+            android:textColorHint="@color/black"
+            android:text="Ingredients"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="16dp"
+            />
+        <LinearLayout
+            android:id="@+id/ingredient_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+        </LinearLayout>
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="50dp"
+            style="@style/MyEditTextStyle"
+            android:fontFamily="@font/yeon_sung"
+            android:textColor="@color/white"
+            android:text="Add Item"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/button_bg"
+
+            android:padding="16dp"
+            android:clickable="true"
+            android:elevation="6dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="32dp"
+
+            />
+    </LinearLayout>
+
+</ScrollView>

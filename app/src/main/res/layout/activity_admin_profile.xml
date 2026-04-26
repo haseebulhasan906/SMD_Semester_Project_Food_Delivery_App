@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/admin_profile"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdminProfile">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <include
+            android:id="@+id/header"
+            layout="@layout/admin_screens_header_layout"></include>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="22dp"
+            android:text="Choose Your Location"
+            android:textColor="@color/back_color" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            app:cardCornerRadius="15dp">
+
+            <AutoCompleteTextView
+                android:id="@+id/location_autocomplete"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:completionThreshold="1"
+                android:drawableEnd="@drawable/ic_down_arrow"
+                android:fontFamily="@font/lato"
+                android:hint="Type your city..."
+                android:padding="16dp"
+                android:textSize="14sp" />
+        </androidx.cardview.widget.CardView>
+
+        <include
+            android:id="@+id/profile_name"
+            layout="@layout/activity_profile_item" />
+
+        <include
+            android:id="@+id/profile_address"
+            layout="@layout/activity_profile_item" />
+
+        <include
+            android:id="@+id/profile_email"
+            layout="@layout/activity_profile_item" />
+
+        <include
+            android:id="@+id/profile_phone"
+            layout="@layout/activity_profile_item" />
+
+        <include
+            android:id="@+id/profile_password"
+            layout="@layout/activity_profile_item" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            app:cardCornerRadius="15dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/yeon_sung"
+                        android:text="Restaurant Image"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/select_image_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="@font/yeon_sung"
+                        android:text="Select Image"
+                        android:textColor="@color/back_color" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/selected_image_view"
+                    android:layout_width="200dp"
+                    android:layout_height="200dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="12dp"
+                    android:background="@null"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/save_info_button"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_margin="16dp"
+            android:elevation="4dp"
+            android:fontFamily="@font/yeon_sung"
+            android:text="Save Information"
+            android:textColor="@color/back_color"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/white"
+            app:cornerRadius="16dp"
+            app:strokeColor="@color/grey"
+            app:strokeWidth="1dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="@font/yeon_sung"
+            android:gravity="center"
+            android:text="@string/designer"
+            android:textColor="@color/back_color"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</ScrollView>

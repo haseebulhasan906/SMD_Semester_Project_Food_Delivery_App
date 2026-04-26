@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/item_ingredient"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    >
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:padding="8dp"
+        />
+    <EditText
+        android:id="@+id/ingredientEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        style="@style/MyEditTextStyle"
+        android:textColorHint="@color/black"
+        android:hint="Add Ingredient"
+        android:inputType="textMultiLine"
+        android:gravity="top"
+        android:minLines="1"
+        android:maxLines="3"
+        android:imeOptions="actionDone"
+        android:padding="4dp"
+        android:background="@null"
+        />
+
+</LinearLayout>
