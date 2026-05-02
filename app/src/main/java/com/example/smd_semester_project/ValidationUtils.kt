@@ -6,7 +6,9 @@ object ValidationUtils {
         val passwordPattern = "^ (?=.*[0-9]) (?=.*[a-z]) (?=.*[A-Z]) (?=.*[@#$%^&+=!]) (?=\\S+$).{8,}$"
         return password.matches(passwordPattern.toRegex())
     }
-
+    fun isEmpty(input:String): Boolean{
+        return input.trim().isEmpty()
+    }
     fun isValidEmail(email: String): Boolean =
         android.util.Patterns.EMAIL_ADDRESS.matcher(email).matches()
 

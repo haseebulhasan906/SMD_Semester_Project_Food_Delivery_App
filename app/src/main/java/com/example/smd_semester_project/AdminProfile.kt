@@ -196,4 +196,15 @@ class AdminProfile : AppCompatActivity() {
             imm.hideSoftInputFromWindow(view.windowToken, 0)
         }
     }
+
+    private fun loadProfileData()
+    {
+        val sharedPrefs = getSharedPreferences("AdminPrefs",MODE_PRIVATE)
+        val adminLocation = sharedPrefs.getString("ADMIN_LOCATION", "No Location")
+        val adminName = sharedPrefs.getString("ADMIN_NAME", "No Admin Name")
+        val resturantName = sharedPrefs.getString("ADMIN_RESTURANT_NAME", "No Resturant Name")
+        val adminEmail = sharedPrefs.getString("ADMIN_EMAIL", "No Email")
+        val adminPassword = sharedPrefs.getString("ADMIN_PASSWORD", "No Password")
+
+    }
 }
